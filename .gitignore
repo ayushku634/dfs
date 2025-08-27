@@ -1,1 +1,8 @@
-bin
+bin/
+*_network/
+/tmp/
+*.log
+.DS_Store
+dfs-benchmark
+*.tmp
+benchmark_test
